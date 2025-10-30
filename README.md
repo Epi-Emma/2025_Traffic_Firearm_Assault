@@ -22,4 +22,5 @@ ___
 
 **If you use this R code, please cite the following publication:**
 
-[INSERT AFTER PUBLICATION]
+Gause EL, McLone S, Dalton C, Morrison C, Jay J. Vehicle traffic as a determinant of community firearm violence. _Inj Epidemiol_. 2025;12(1):70. doi:10.1186/s40621-025-00628-3
+
